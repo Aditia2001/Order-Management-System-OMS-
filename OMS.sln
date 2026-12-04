@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Backend", "Backend", "{5958EC96-A027-469B-8AA0-39738C49382B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OMS.API", "Backend\OMS.API\OMS.API.csproj", "{FDEA4B57-CE6B-4C45-823A-EF00B27DD53F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{0DD107E3-A35E-403C-8A97-06816B8D24DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OMS.Tests", "Tests\OMS.Tests\OMS.Tests.csproj", "{210E9268-37D4-418E-94EC-155818BF487C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDEA4B57-CE6B-4C45-823A-EF00B27DD53F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDEA4B57-CE6B-4C45-823A-EF00B27DD53F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDEA4B57-CE6B-4C45-823A-EF00B27DD53F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDEA4B57-CE6B-4C45-823A-EF00B27DD53F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{210E9268-37D4-418E-94EC-155818BF487C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{210E9268-37D4-418E-94EC-155818BF487C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{210E9268-37D4-418E-94EC-155818BF487C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{210E9268-37D4-418E-94EC-155818BF487C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FDEA4B57-CE6B-4C45-823A-EF00B27DD53F} = {5958EC96-A027-469B-8AA0-39738C49382B}
+		{210E9268-37D4-418E-94EC-155818BF487C} = {0DD107E3-A35E-403C-8A97-06816B8D24DC}
+	EndGlobalSection
+EndGlobal
